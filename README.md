@@ -14,6 +14,18 @@
 
 ---
 
+## What It Checks
+- 95 characters, starts with `4` = Standard address
+- 95 characters, starts with `8` = Subaddress
+- 106 characters = Integrated address
+- Starts with `0x` = Ethereum address, not Monero
+- Invalid characters or wrong length = Fake / Invalid
+
+This check only verifies the **format**. No one can tell who owns an address.
+
+**GhostSwap** = Swap coins without an account—coins go straight to your wallet.
+
+
 ## 🚀 How to Install (Chrome)
 
 Since this extension is not yet published on the Chrome Web Store, you can load it manually in Developer Mode:
